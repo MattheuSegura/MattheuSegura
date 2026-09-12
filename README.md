@@ -9,7 +9,7 @@ Building skills in routing & switching, network security, and automation through
 
 Transition into a Network Engineer role leveraging strong foundations in troubleshooting, systems support, network analysis, and infrastructure technologies
 
-## Cybersecurity Portfolio
+## Networking Portfolio
 
 | Network Analysis Labs                                        | Associated Project         |
 |-----------------------------------------------|----------------------------|
@@ -23,11 +23,6 @@ Transition into a Network Engineer role leveraging strong foundations in trouble
 | TBA                  | Lab|
 | TBA                  | Lab|
 
-| Cloud Security Labs                                        | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| TBA                  | Lab|
-| TBA                  | Lab|
-| TBA                  | Lab|
 
 ## Tools
 
