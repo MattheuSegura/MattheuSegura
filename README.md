@@ -2,12 +2,12 @@
 <a href="https://linkedin.com/in/MattheuSegura/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 
-IT Professional transitioning into Network Engineering.
-Building skills in routing & switching, network security, and automation through hands-on labs and Cisco certifications.
+IT Professional transitioning into Cloud/Network Engineering.
+Building skills in linux, networking, AWS, and automation through hands-on labs and Certifications.
 
 ## Objective
 
-Transition into a Network Engineer role leveraging strong foundations in troubleshooting, systems support, network analysis, and infrastructure technologies
+Transition into a Cloud Engineer role leveraging strong foundations in troubleshooting, cloud, network analysis, and infrastructure technologies
 
 ## Networking Portfolio
 
@@ -17,7 +17,7 @@ Transition into a Network Engineer role leveraging strong foundations in trouble
 | Malware Traffic Analysis & Investigation | <a href="https://github.com/MattheuSegura/Malware-Traffic-Analysis-Investigation/tree/main">Malware Analysis Lab</a>|
 | DNS Traffic Analysis & Investigation         | In Progress|
 
-| Security Labs                                        | Associated Project         |
+| Cloud Labs                                        | Associated Project         |
 |-----------------------------------------------|----------------------------|
 | TBA                  | Lab|
 | TBA                  | Lab|
