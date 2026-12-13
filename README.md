@@ -15,7 +15,7 @@ Transition into a Cloud Engineer role leveraging strong foundations in troublesh
 |-----------------------------------------------|----------------------------|
 | Analyzing HTTP Traffic          | <a href="https://github.com/MattheuSegura/Analyzing-HTTP-Traffic-with-Wireshark/tree/main">Packet Analysis Lab</a>|
 | Malware-Incident-Analysis & Investigation | <a href="https://github.com/MattheuSegura/Malware-Traffic-Analysis-Investigation/tree/main">Malware Analysis Lab</a>|
-| Malware-Lumma-Stealer-Incident-Analysis         | In Progress|
+| Malware-Lumma Stealer-Incident-Analysis         | In Progress|
 | Decrypting and Analyzing SSL/TLS Traffic                | Lab|
 
 | Cloud Labs                                        | Associated Project         |
