@@ -17,7 +17,6 @@ Transition into a Cloud Engineer role leveraging strong foundations in troublesh
 | Malware Traffic Analysis & Investigation | <a href="https://github.com/MattheuSegura/Malware-Traffic-Analysis-Investigation/tree/main">Malware Analysis Lab</a>|
 | Decrypting and Analyzing SSL/TLS Traffic         | In Progress|
 | Network Intrusion Detection                 | Lab|
-| TBA                  | Lab|
 
 | Cloud Labs                                        | Associated Project         |
 |-----------------------------------------------|----------------------------|
