@@ -2,7 +2,7 @@
 <a href="https://linkedin.com/in/MattheuSegura/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 
-IT Professional transitioning into Cloud/Network Engineering.
+IT Support Specialist transitioning into Cloud/Network Engineering.
 Building skills in linux, networking, AWS, and automation through hands-on labs and Certifications.
 
 ## Objective
