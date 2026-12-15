@@ -20,7 +20,7 @@ Transition into a Cloud Engineer role leveraging strong foundations in troublesh
 
 | Sys Admin Labs                                        | Associated Project         
 |-----------------------------------------------|----------------------------|
-| TBA                  | Lab|
+| Active Directory (Basics)                  | Lab|
 | TBA                  | Lab|
 | TBA                  | Lab|
 
