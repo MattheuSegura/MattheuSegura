@@ -18,6 +18,12 @@ Transition into a Cloud Engineer role leveraging strong foundations in troublesh
 | Malware-Lumma Stealer-Incident-Analysis & Investigation        | <a href="https://github.com/MattheuSegura/Malware-Analysis-Investigation">Malware Investigation Lab</a>| 
 
 
+| Sys Admin Labs                                        | Associated Project         
+|-----------------------------------------------|----------------------------|
+| TBA                  | Lab|
+| TBA                  | Lab|
+| TBA                  | Lab|
+
 | Cloud Labs                                        | Associated Project         
 |-----------------------------------------------|----------------------------|
 | TBA                  | Lab|
