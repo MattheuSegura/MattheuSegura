@@ -9,7 +9,7 @@ Building skills in linux, networking, Azure, and automation through hands-on lab
 
 Transition into a Cloud Engineer role leveraging strong foundations in troubleshooting, cloud, network analysis, and infrastructure technologies
 
-## Networking Portfolio
+## Home Lab Portfolio
 
 | Network Analysis Labs                                        | Associated Project         |
 |-----------------------------------------------|----------------------------|
@@ -20,9 +20,9 @@ Transition into a Cloud Engineer role leveraging strong foundations in troublesh
 
 | Sys Admin Labs                                        | Associated Project         
 |-----------------------------------------------|----------------------------|
-| Active Directory                  |<a href="https://github.com/MattheuSegura/Active-Directory-Lab-VMware">Acitve Directory Home Lab</a>|
-| DHCP Configuration                  | Lab|
-| TBA                  | Lab|
+| Active Directory                  |<a href="https://github.com/MattheuSegura/Active-Directory-Lab-VMware">Acitve Directory Basics</a>|
+| Active Directory                  |<a href="">Directories & Identities</a>|
+| Active Directory                  |<a href="">Authentication & DNS</a>|
 
 | Cloud Labs                                        | Associated Project         
 |-----------------------------------------------|----------------------------|
