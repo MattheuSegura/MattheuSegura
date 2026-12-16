@@ -20,7 +20,7 @@ Transition into a Cloud Engineer role leveraging strong foundations in troublesh
 
 | Sys Admin Labs                                        | Associated Project         
 |-----------------------------------------------|----------------------------|
-| Active Directory (Basics)                  | Lab|
+| Active Directory                  |<a href="https://github.com/MattheuSegura/Active-Directory-Lab-VMware">Acitve Directory Home Lab</a>|
 | DHCP Configuration                  | Lab|
 | TBA                  | Lab|
 
