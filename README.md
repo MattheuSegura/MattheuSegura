@@ -63,3 +63,4 @@ Transition into a Cloud Engineer role leveraging strong foundations in troublesh
 - <a href="https://github.com/MattheuSegura/Analyzing-HTTP-Traffic-with-Wireshark/tree/main">Packet Analysis Lab</a>
 - <a href="https://github.com/MattheuSegura/Malware-Traffic-Analysis-Investigation/tree/main">Malware Analysis Lab</a>
 - <a href="https://github.com/MattheuSegura/Malware-Analysis-Investigation">Malware Investigation Lab</a>
+- <a href="https://github.com/MattheuSegura/Active-Directory-Lab-VMware">Acitve Directory Basics</a>
