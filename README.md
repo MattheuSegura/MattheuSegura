@@ -21,7 +21,7 @@ Transition into a Cloud Engineer role leveraging strong foundations in troublesh
 | Sys Admin Labs                                        | Associated Project         
 |-----------------------------------------------|----------------------------|
 | Active Directory                  |<a href="https://github.com/MattheuSegura/Active-Directory-Lab-VMware">Acitve Directory Basics</a>|
-| Active Directory                  |<a href="">Directories & Identities</a>|
+| Active Directory                  |<a href="https://github.com/MattheuSegura/Active-Directory-Lab-Directories-Identities">Directories & Identities</a>|
 | Active Directory                  |<a href="">Authentication & DNS</a>|
 
 | Cloud Labs                                        | Associated Project         
