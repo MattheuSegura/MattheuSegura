@@ -2,12 +2,10 @@
 <a href="https://linkedin.com/in/MattheuSegura/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 
-IT Support Specialist transitioning into Cloud Engineering.
-Building skills in linux, networking, Azure, and automation through hands-on labs and Certifications.
-
 ## Objective
 
-Transition into a Cloud Engineer role leveraging strong foundations in troubleshooting, cloud, network analysis, and infrastructure technologies
+IT Support Specialist transitioning into Cloud Engineering.
+Building skills in system administration, networking, AD/Azure, and automation through hands-on labs and Certifications.
 
 ## Home Lab Portfolio
 
