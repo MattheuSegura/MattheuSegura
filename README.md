@@ -62,3 +62,5 @@ Building skills in system administration, networking, AD/Azure, and automation t
 - <a href="https://github.com/MattheuSegura/Malware-Traffic-Analysis-Investigation/tree/main">Malware Analysis Lab</a>
 - <a href="https://github.com/MattheuSegura/Malware-Analysis-Investigation">Malware Investigation Lab</a>
 - <a href="https://github.com/MattheuSegura/Active-Directory-Lab-VMware">Acitve Directory Basics</a>
+- <a href="https://github.com/MattheuSegura/Active-Directory-Lab-Directories-Identities">Directories & Identities</a>
+- <a href="https://github.com/MattheuSegura/Active-Directory-Lab-Authentication-DNS">Authentication & DNS</a>
