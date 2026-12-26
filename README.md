@@ -21,7 +21,7 @@ Building skills in system administration, networking, AD/Azure, and automation t
 | Active Directory                  |<a href="https://github.com/MattheuSegura/Active-Directory-Lab-VMware">Acitve Directory Basics</a>|
 | Active Directory                  |<a href="https://github.com/MattheuSegura/Active-Directory-Lab-Directories-Identities">Directories & Identities</a>|
 | Active Directory                  |<a href="https://github.com/MattheuSegura/Active-Directory-Lab-Authentication-DNS">Authentication & DNS</a>|
-| DHCP SRV Configuration                  |<a href="https://github.com/MattheuSegura/DHCP-Configuration">DHCP Configuration</a>|
+| DHCP Server Configuration                  |<a href="https://github.com/MattheuSegura/DHCP-Configuration">DHCP Configuration</a>|
 
 | Cloud Labs                                        | Associated Project         
 |-----------------------------------------------|----------------------------|
