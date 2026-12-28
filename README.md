@@ -4,12 +4,12 @@
 
 ## Objective
 
-IT Support Specialist transitioning into Cloud Engineering.
+IT Support Specialist building towards Cloud Engineering.
 Building skills in system administration, networking, AD/Azure, and automation through hands-on labs and Certifications.
 
 ## Home Lab Portfolio
 
-| Network Analysis Labs                                        | Associated Project         |
+| Networking Labs                                        | Associated Project         |
 |-----------------------------------------------|----------------------------|
 | Analyzing HTTP Traffic          | <a href="https://github.com/MattheuSegura/Analyzing-HTTP-Traffic-with-Wireshark">Packet Analysis Lab</a>|
 | Malware-RAT-Incident-Analysis & Investigation | <a href="https://github.com/MattheuSegura/Malware-Traffic-Analysis-Investigation">Malware Investigation Lab</a>|
